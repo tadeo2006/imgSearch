@@ -1,0 +1,13 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Carpetas de resultados generadas (nombre_AAAAMMDD_HHMMSS)
+*_20[0-9][0-9][0-9][0-9][0-9][0-9]_[0-9][0-9][0-9][0-9][0-9][0-9]/
+
+# Sistema
+.DS_Store
